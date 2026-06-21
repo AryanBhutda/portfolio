@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aryan Bhutada — Cloud, Automation & AI Engineer</title>
+  <meta name="description" content="Aryan Bhutada — DXP Support Engineer at Acquia building cloud infrastructure, automations and AI agents. Full-stack developer crafting refined, useful software." />
+  <meta name="author" content="Aryan Bhutada" />
+
+  <meta property="og:title" content="Aryan Bhutada — Cloud, Automation & AI Engineer" />
+  <meta property="og:description" content="Keeping cloud platforms fast and reliable by day, building AI agents and automations by night." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Preloader ===== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__inner">
+      <div class="preloader__name">
+        <span>A</span><span>R</span><span>Y</span><span>A</span><span>N</span>
+      </div>
+      <div class="preloader__bar"><span id="preloaderFill"></span></div>
+      <div class="preloader__count"><span id="preloaderCount">0</span><i>%</i></div>
+    </div>
+  </div>
+
+  <!-- ===== Custom cursor ===== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ===== Scroll progress ===== -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===== Animated background ===== -->
+  <div class="bg-aurora" aria-hidden="true">
+    <span class="orb orb--1"></span>
+    <span class="orb orb--2"></span>
+    <span class="orb orb--3"></span>
+  </div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <canvas class="bg-particles" id="particles" aria-hidden="true"></canvas>
+  <div class="bg-noise" aria-hidden="true"></div>
+
+  <!-- ===== Navbar ===== -->
+  <header class="nav" id="nav">
+    <a href="#home" class="nav__logo" data-cursor="hover">
+      <span class="nav__logo-mark">AB</span>
+      <span class="nav__logo-pulse"></span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#home" class="nav__link is-active" data-cursor="hover">Home</a>
+      <a href="#about" class="nav__link" data-cursor="hover">About</a>
+      <a href="#skills" class="nav__link" data-cursor="hover">Skills</a>
+      <a href="#experience" class="nav__link" data-cursor="hover">Journey</a>
+      <a href="#work" class="nav__link" data-cursor="hover">Work</a>
+      <a href="#contact" class="nav__link" data-cursor="hover">Contact</a>
+    </nav>
+    <a href="#contact" class="nav__cta btn btn--ghost" data-cursor="hover">
+      Let's talk <i class="arrow">→</i>
+    </a>
+    <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home">
+      <div class="hero__grid">
+        <div class="hero__content">
+          <div class="hero__eyebrow reveal" data-reveal>
+            <span class="status-dot"></span>
+            DXP Support Engineer @ Acquia · Nagpur, India
+          </div>
+
+          <h1 class="hero__title">
+            <span class="line"><span class="word">Aryan</span></span>
+            <span class="line"><span class="word grad">Bhutada</span></span>
+          </h1>
+
+          <div class="hero__role reveal" data-reveal>
+            <span class="hero__role-prefix">I build</span>
+            <span class="rotator" id="rotator">
+              <span class="rotator__word is-active">AI agents</span>
+            </span>
+          </div>
+
+          <p class="hero__lead reveal" data-reveal>
+            I keep cloud platforms fast and reliable at Acquia by day, and build
+            AI agents, CLIs and automations that quietly do the heavy lifting by night —
+            turning repetitive work into one clean command.
+          </p>
+
+          <div class="hero__actions reveal" data-reveal>
+            <a href="#work" class="btn btn--primary magnetic" data-cursor="hover">
+              <span>View my work</span>
+              <i class="arrow">→</i>
+            </a>
+            <a href="#contact" class="btn btn--ghost magnetic" data-cursor="hover">
+              <span>Get in touch</span>
+            </a>
+          </div>
+
+          <div class="hero__stats reveal" data-reveal>
+            <div class="stat">
+              <span class="stat__num" data-count="10" data-suffix="+">0</span>
+              <span class="stat__label">Projects shipped</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="20" data-suffix="+">0</span>
+              <span class="stat__label">Tools &amp; tech</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="4" data-suffix="">0</span>
+              <span class="stat__label">Certifications</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="3" data-suffix="">0</span>
+              <span class="stat__label">Companies</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="portrait" id="portrait" data-cursor="hover">
+            <div class="portrait__halo"></div>
+            <div class="portrait__frame">
+              <span class="portrait__conic"></span>
+              <span class="portrait__inner">
+                <img src="assets/aryan-hero.jpg" alt="Aryan Bhutada" />
+                <span class="portrait__sheen"></span>
+              </span>
+            </div>
+            <div class="portrait__ring portrait__ring--1"></div>
+            <div class="portrait__ring portrait__ring--2"></div>
+
+            <span class="float-chip float-chip--a">Cloud Infra</span>
+            <span class="float-chip float-chip--b">AI Agents</span>
+            <span class="float-chip float-chip--c">Acquia Cloud</span>
+            <span class="float-chip float-chip--d">Full-Stack</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero__scroll" data-cursor="hover" aria-label="Scroll down">
+        <span class="hero__scroll-mouse"><i></i></span>
+        <span class="hero__scroll-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ===== Marquee ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Cloud Infrastructure</span><i>✦</i>
+        <span>Acquia Cloud</span><i>✦</i>
+        <span>Python</span><i>✦</i>
+        <span>AI Agents</span><i>✦</i>
+        <span>React &amp; Next.js</span><i>✦</i>
+        <span>Node.js</span><i>✦</i>
+        <span>PHP / Symfony</span><i>✦</i>
+        <span>AWS</span><i>✦</i>
+        <span>Automation</span><i>✦</i>
+        <span>Cloudflare</span><i>✦</i>
+        <span>PyTorch</span><i>✦</i>
+        <span>Docker</span><i>✦</i>
+        <span>Cloud Infrastructure</span><i>✦</i>
+        <span>Acquia Cloud</span><i>✦</i>
+        <span>Python</span><i>✦</i>
+        <span>AI Agents</span><i>✦</i>
+        <span>React &amp; Next.js</span><i>✦</i>
+        <span>Node.js</span><i>✦</i>
+        <span>PHP / Symfony</span><i>✦</i>
+        <span>AWS</span><i>✦</i>
+        <span>Automation</span><i>✦</i>
+        <span>Cloudflare</span><i>✦</i>
+        <span>PyTorch</span><i>✦</i>
+        <span>Docker</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ===== About ===== -->
+    <section class="about section" id="about">
+      <div class="section__head">
+        <span class="section__index">01</span>
+        <h2 class="section__title split-text">About</h2>
+        <span class="section__rule reveal" data-reveal></span>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__media reveal" data-reveal>
+          <div class="about__photo">
+            <img src="assets/aryan-about.jpg" alt="Aryan Bhutada outdoors" />
+          </div>
+          <div class="about__badge">
+            <span class="about__badge-big">1.5+</span>
+            <span class="about__badge-small">years in production</span>
+          </div>
+        </div>
+
+        <div class="about__body">
+          <p class="about__big reveal" data-reveal>
+            I'm an engineer who lives where <em>infrastructure</em>, <em>automation</em>
+            and <em>AI</em> meet.
+          </p>
+          <p class="reveal" data-reveal>
+            At <strong>Acquia</strong>, I diagnose and resolve the gnarly stuff — Drupal,
+            PHP-FPM tuning, databases, load balancing, SSL/TLS, security and
+            <strong>cloud infrastructure</strong>. I treat every support case as a systems
+            puzzle, then automate the fix so it never comes back.
+          </p>
+          <p class="reveal" data-reveal>
+            Off the clock, I'm obsessed with building <strong>AI agents</strong>, CLIs and
+            automations — a real-time poker advisor, an AI study coach, Cloudflare and support
+            tooling, Slack and WhatsApp bots. If a task is repetitive, I'd rather teach a machine
+            to do it.
+          </p>
+
+          <!-- Command card -->
+          <div class="terminal reveal" data-reveal data-cursor="hover">
+            <div class="terminal__bar">
+              <span class="terminal__dot"></span>
+              <span class="terminal__dot"></span>
+              <span class="terminal__dot"></span>
+              <span class="terminal__name">aryan@edge — a day in commands</span>
+            </div>
+            <pre class="terminal__body" id="terminal"></pre>
+          </div>
+
+          <div class="about__tags reveal" data-reveal>
+            <span class="chip">Backend &amp; APIs</span>
+            <span class="chip">Automation</span>
+            <span class="chip">AI Agents</span>
+            <span class="chip">Full-Stack</span>
+            <span class="chip">Cloud &amp; DevOps</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="skills section" id="skills">
+      <div class="section__head">
+        <span class="section__index">02</span>
+        <h2 class="section__title split-text">Toolkit</h2>
+        <span class="section__rule reveal" data-reveal></span>
+      </div>
+
+      <p class="section__intro reveal" data-reveal>
+        The stack I reach for — from the edge and the cloud down to the data layer,
+        and everything I automate in between.
+      </p>
+
+      <div class="strengths reveal" data-reveal>
+        <div class="strength" data-level="93">
+          <div class="strength__top"><span>Cloud &amp; Infrastructure</span><i>Expert</i></div>
+          <div class="strength__bar"><span></span></div>
+        </div>
+        <div class="strength" data-level="90">
+          <div class="strength__top"><span>Automation &amp; AI Agents</span><i>Advanced</i></div>
+          <div class="strength__bar"><span></span></div>
+        </div>
+        <div class="strength" data-level="88">
+          <div class="strength__top"><span>Full-Stack Engineering</span><i>Advanced</i></div>
+          <div class="strength__bar"><span></span></div>
+        </div>
+        <div class="strength" data-level="85">
+          <div class="strength__top"><span>Backend &amp; APIs</span><i>Advanced</i></div>
+          <div class="strength__bar"><span></span></div>
+        </div>
+      </div>
+
+      <div class="skills__grid">
+        <article class="skill-card reveal" data-reveal data-cursor="hover">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 0 0 .45-8.98A6 6 0 0 0 6.3 9.5 4 4 0 0 0 6.5 19h11Z"/></svg>
+          </div>
+          <h3>Cloud &amp; Infrastructure</h3>
+          <p>Where I spend my days — keeping platforms fast, secure and resilient.</p>
+          <ul class="tag-list">
+            <li>Acquia Cloud</li><li>AWS (EC2/S3/RDS/CloudFront)</li><li>Cloudflare</li>
+            <li>Load Balancing</li><li>SSL/TLS</li><li>Linux</li><li>Nginx / Apache</li><li>Monitoring</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal" data-reveal data-cursor="hover">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v2.5M15 2v2.5M9 19.5V22M15 19.5V22M2 9h2.5M2 15h2.5M19.5 9H22M19.5 15H22"/></svg>
+          </div>
+          <h3>AI &amp; Automation</h3>
+          <p>Agents, pipelines and bots that turn repetitive work into one command.</p>
+          <ul class="tag-list">
+            <li>Claude / LLM APIs</li><li>AI Agents</li><li>PyTorch</li><li>Hugging Face</li>
+            <li>Apps Script</li><li>WhatsApp / Slack APIs</li><li>RAG</li><li>Web Scraping</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal" data-reveal data-cursor="hover">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Languages</h3>
+          <p>Fluent across the systems, scripting and web spectrum.</p>
+          <ul class="tag-list">
+            <li>Python</li><li>JavaScript</li><li>PHP</li><li>C++</li>
+            <li>SQL</li><li>Bash / Shell</li><li>Kotlin</li><li>Ruby</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal" data-reveal data-cursor="hover">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5"/></svg>
+          </div>
+          <h3>Web &amp; Apps</h3>
+          <p>Full-stack products with clean, responsive, fast interfaces.</p>
+          <ul class="tag-list">
+            <li>React.js</li><li>Next.js</li><li>Node / Express</li><li>FastAPI</li>
+            <li>Tailwind CSS</li><li>Jetpack Compose</li><li>HTML5 / CSS3</li><li>Symfony</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal" data-reveal data-cursor="hover">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg>
+          </div>
+          <h3>Data &amp; ML</h3>
+          <p>From wrangling to modelling to telling the story with charts.</p>
+          <ul class="tag-list">
+            <li>PostgreSQL</li><li>Oracle</li><li>MongoDB</li><li>Pandas / NumPy</li>
+            <li>Matplotlib / Seaborn</li><li>Streamlit</li><li>Power BI</li><li>Tableau</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal" data-reveal data-cursor="hover">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a3.7 3.7 0 0 0-4.94 4.94L3 18l3 3 6.76-6.76a3.7 3.7 0 0 0 4.94-4.94l-2.3 2.3-2.7-2.7 2.3-2.3Z"/></svg>
+          </div>
+          <h3>DevOps &amp; Tooling</h3>
+          <p>Shipping reliably with the right pipes, packages and version control.</p>
+          <ul class="tag-list">
+            <li>Docker</li><li>Git</li><li>Jenkins / CI</li><li>FPM / Debian pkg</li>
+            <li>PHAR builds</li><li>Linux</li><li>REST APIs</li><li>CLI design</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Experience / Journey (chronological — earliest first) ===== -->
+    <section class="experience section" id="experience">
+      <div class="section__head">
+        <span class="section__index">03</span>
+        <h2 class="section__title split-text">Journey</h2>
+        <span class="section__rule reveal" data-reveal></span>
+      </div>
+
+      <p class="section__intro reveal" data-reveal>
+        Where it began and how it's going — from the first lecture hall to the production edge.
+      </p>
+
+      <div class="timeline">
+        <span class="timeline__spine" aria-hidden="true"><i id="timelineFill"></i></span>
+
+        <article class="tl-item reveal" data-reveal>
+          <span class="tl-item__node"></span>
+          <div class="tl-item__card" data-cursor="hover">
+            <div class="tl-item__top">
+              <span class="tl-item__date">2021 — 2025</span>
+              <span class="tl-item__tag">Symbiosis Institute of Technology</span>
+            </div>
+            <h3>B.Tech, Information Technology</h3>
+            <p>
+              Where it started. GPA 7.5, with coursework in Operating Systems, Data Structures,
+              Algorithms, AI, Machine Learning, Networking and Databases — and elected President
+              of the Students' Representative Council.
+            </p>
+          </div>
+        </article>
+
+        <article class="tl-item reveal" data-reveal>
+          <span class="tl-item__node"></span>
+          <div class="tl-item__card" data-cursor="hover">
+            <div class="tl-item__top">
+              <span class="tl-item__date">Jun 2022 — Aug 2022</span>
+              <span class="tl-item__tag">Salesforce · Remote</span>
+            </div>
+            <h3>Developer — Virtual Internship</h3>
+            <p>
+              My first taste of building on a real platform — eight weeks across Salesforce
+              fundamentals, org setup, relationship &amp; process automation, flows, security,
+              and Apex testing &amp; debugging.
+            </p>
+          </div>
+        </article>
+
+        <article class="tl-item reveal" data-reveal>
+          <span class="tl-item__node"></span>
+          <div class="tl-item__card" data-cursor="hover">
+            <div class="tl-item__top">
+              <span class="tl-item__date">Aug 2024 — Dec 2024</span>
+              <span class="tl-item__tag">Habuild Healthtech</span>
+            </div>
+            <h3>Software Developer</h3>
+            <p>
+              Built a personalised form-creation platform (React, Next.js, Node, PostgreSQL)
+              that replaced Google Forms with custom forms and unique per-user URLs. Shipped an
+              email-automation system using Google Apps Script + WhatsApp API, wired to Sheets
+              for real-time activity tracking.
+            </p>
+          </div>
+        </article>
+
+        <article class="tl-item reveal" data-reveal>
+          <span class="tl-item__node tl-item__node--now"></span>
+          <div class="tl-item__card" data-cursor="hover">
+            <div class="tl-item__top">
+              <span class="tl-item__date">Dec 2024 — Present</span>
+              <span class="tl-item__tag tl-item__tag--now">Acquia · Remote</span>
+            </div>
+            <h3>Associate DXP Support Specialist</h3>
+            <p>
+              Today. I diagnose and resolve complex infrastructure across Drupal, PHP-FPM,
+              databases and service orchestration. I own load-balancing strategy, elastic IPs,
+              SSL/TLS and edge security, and drive cloud migrations, CLI/API deployment
+              workflows, SSO/SAML/OAuth, and automated root-cause analysis with engineering.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Work / Projects ===== -->
+    <section class="work section" id="work">
+      <div class="section__head">
+        <span class="section__index">04</span>
+        <h2 class="section__title split-text">Selected Work</h2>
+        <span class="section__rule reveal" data-reveal></span>
+      </div>
+
+      <div class="work__filters reveal" data-reveal>
+        <button class="filter is-active" data-filter="all" data-cursor="hover">All</button>
+        <button class="filter" data-filter="ai" data-cursor="hover">AI &amp; Automation</button>
+        <button class="filter" data-filter="cloud" data-cursor="hover">Cloud &amp; Edge</button>
+        <button class="filter" data-filter="web" data-cursor="hover">Web &amp; Mobile</button>
+      </div>
+
+      <div class="work__grid" id="workGrid">
+
+        <article class="proj reveal" data-reveal data-category="web" data-cursor="hover">
+          <div class="proj__glow"></div>
+          <div class="proj__top">
+            <span class="proj__num">01</span>
+            <span class="proj__badge">Personal build</span>
+          </div>
+          <h3 class="proj__title">PokerEdge</h3>
+          <p class="proj__desc">
+            A native Android poker advisor that computes live hand-strength and decision advice
+            in real time. Tuned the Jetpack Compose UI with Baseline Profiles and reduced
+            recomposition for buttery 60fps play.
+          </p>
+          <ul class="proj__tags">
+            <li>Kotlin</li><li>Jetpack Compose</li><li>Android</li><li>Real-time</li>
+          </ul>
+        </article>
+
+        <article class="proj reveal" data-reveal data-category="ai" data-cursor="hover">
+          <div class="proj__glow"></div>
+          <div class="proj__top">
+            <span class="proj__num">02</span>
+            <span class="proj__badge">AI · Personal build</span>
+          </div>
+          <h3 class="proj__title">CAT Prep AI Coach</h3>
+          <p class="proj__desc">
+            A personal AI tutor that ingests practice PDFs, generates adaptive drills, explains
+            mistakes and tracks progress toward a 99.99-percentile goal. Built on the Claude API
+            with a retrieval pipeline over my own question bank.
+          </p>
+          <ul class="proj__tags">
+            <li>FastAPI</li><li>React</li><li>Claude API</li><li>RAG</li>
+          </ul>
+        </article>
+
+        <article class="proj reveal" data-reveal data-category="cloud" data-cursor="hover">
+          <div class="proj__glow"></div>
+          <div class="proj__top">
+            <span class="proj__num">03</span>
+            <span class="proj__badge">Production · Acquia</span>
+          </div>
+          <h3 class="proj__title">Automated Edge Release Pipeline</h3>
+          <p class="proj__desc">
+            Built and shipped weekly edge-configuration releases — security and delivery
+            policies — packaged as versioned Debian artifacts via FPM and rolled out through
+            CI across production and canary stages.
+          </p>
+          <ul class="proj__tags">
+            <li>Ruby</li><li>FPM</li><li>CI/CD</li><li>Edge</li>
+          </ul>
+        </article>
+
+        <article class="proj reveal" data-reveal data-category="cloud" data-cursor="hover">
+          <div class="proj__glow"></div>
+          <div class="proj__top">
+            <span class="proj__num">04</span>
+            <span class="proj__badge">CLI · Open tooling</span>
+          </div>
+          <h3 class="proj__title">cfcli — Cloudflare CLI</h3>
+          <p class="proj__desc">
+            A PHP / Symfony Console CLI, distributed as a single PHAR, automating 50+ Cloudflare
+            API operations and profile-based zone sync from YAML — DNS and edge config without
+            ever touching the dashboard.
+          </p>
+          <ul class="proj__tags">
+            <li>PHP</li><li>Symfony</li><li>Cloudflare API</li><li>PHAR</li>
+          </ul>
+        </article>
+
+        <article class="proj reveal" data-reveal data-category="ai" data-cursor="hover">
+          <div class="proj__glow"></div>
+          <div class="proj__top">
+            <span class="proj__num">05</span>
+            <span class="proj__badge">ML · Computer Vision</span>
+          </div>
+          <h3 class="proj__title">Image Caption Generator</h3>
+          <p class="proj__desc">
+            An encoder–decoder vision model that writes descriptive captions for images,
+            built on PyTorch with Hugging Face pre-trained backbones for image-to-text.
+          </p>
+          <ul class="proj__tags">
+            <li>Python</li><li>PyTorch</li><li>Hugging Face</li><li>CV</li>
+          </ul>
+        </article>
+
+        <article class="proj reveal" data-reveal data-category="cloud" data-cursor="hover">
+          <div class="proj__glow"></div>
+          <div class="proj__top">
+            <span class="proj__num">06</span>
+            <span class="proj__badge">CLI · Support tooling</span>
+          </div>
+          <h3 class="proj__title">Support-Tools</h3>
+          <p class="proj__desc">
+            A Symfony Console toolkit automating Acquia global-support workflows, hardened with
+            Docker-based CI — PHPUnit, PHPCS, PHPMD and php-compatibility on every change.
+          </p>
+          <ul class="proj__tags">
+            <li>PHP</li><li>Symfony</li><li>Docker</li><li>CI</li>
+          </ul>
+        </article>
+
+        <article class="proj reveal" data-reveal data-category="web" data-cursor="hover">
+          <div class="proj__glow"></div>
+          <div class="proj__top">
+            <span class="proj__num">07</span>
+            <span class="proj__badge">Full-Stack</span>
+          </div>
+          <h3 class="proj__title">Habuild Forms</h3>
+          <p class="proj__desc">
+            A custom form-builder that replaced Google Forms — customizable forms with unique
+            per-user URL generation, built end-to-end in Next.js, Node and PostgreSQL.
+          </p>
+          <ul class="proj__tags">
+            <li>Next.js</li><li>Node.js</li><li>PostgreSQL</li><li>React</li>
+          </ul>
+        </article>
+
+        <article class="proj reveal" data-reveal data-category="ai" data-cursor="hover">
+          <div class="proj__glow"></div>
+          <div class="proj__top">
+            <span class="proj__num">08</span>
+            <span class="proj__badge">IoT · Smart City</span>
+          </div>
+          <h3 class="proj__title">Street-Light Fault Detection</h3>
+          <p class="proj__desc">
+            A centralized IoT system detecting street-light faults in real time using ESP8266 +
+            LDR sensors, pushing instant alerts through Blynk to cut energy waste and maintenance.
+          </p>
+          <ul class="proj__tags">
+            <li>ESP8266</li><li>NodeMCU</li><li>Blynk</li><li>Sensors</li>
+          </ul>
+        </article>
+
+        <article class="proj reveal" data-reveal data-category="web" data-cursor="hover">
+          <div class="proj__glow"></div>
+          <div class="proj__top">
+            <span class="proj__num">09</span>
+            <span class="proj__badge">MERN · Finance</span>
+          </div>
+          <h3 class="proj__title">Expense Tracker</h3>
+          <p class="proj__desc">
+            A full-stack personal-finance app with authentication, dynamic updates and real-time
+            data visualization of income and spending — built on the MERN stack.
+          </p>
+          <ul class="proj__tags">
+            <li>MongoDB</li><li>Express</li><li>React</li><li>Node.js</li>
+          </ul>
+        </article>
+
+        <article class="proj reveal" data-reveal data-category="ai" data-cursor="hover">
+          <div class="proj__glow"></div>
+          <div class="proj__top">
+            <span class="proj__num">10</span>
+            <span class="proj__badge">Automation</span>
+          </div>
+          <h3 class="proj__title">Report &amp; Alert Automation</h3>
+          <p class="proj__desc">
+            Automated task-report notifications via Google Apps Script and the WhatsApp API,
+            wired into Google Sheets for live activity tracking — plus Slack alerting for the
+            things that matter.
+          </p>
+          <ul class="proj__tags">
+            <li>Apps Script</li><li>WhatsApp API</li><li>Slack</li><li>Sheets</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== Beyond / Credentials ===== -->
+    <section class="beyond section" id="beyond">
+      <div class="section__head">
+        <span class="section__index">05</span>
+        <h2 class="section__title split-text">Beyond the Code</h2>
+        <span class="section__rule reveal" data-reveal></span>
+      </div>
+
+      <div class="beyond__grid">
+        <div class="beyond__col reveal" data-reveal>
+          <h3 class="beyond__h">Certifications</h3>
+          <ul class="beyond__list">
+            <li><span>Machine Learning Specialization</span><i>Stanford University</i></li>
+            <li><span>AWS Cloud Practitioner</span><i>Amazon Web Services · 2024</i></li>
+            <li><span>Data Structures &amp; Algorithms</span><i>UC San Diego · Coursera</i></li>
+            <li><span>Product &amp; Brand Management</span><i>IIT Roorkee</i></li>
+          </ul>
+        </div>
+
+        <div class="beyond__col reveal" data-reveal>
+          <h3 class="beyond__h">Leadership</h3>
+          <ul class="beyond__list">
+            <li><span>President, Students' Representative Council</span><i>SIT Nagpur</i></li>
+            <li><span>Head of Operations, Branding Committee</span><i>SIT Nagpur</i></li>
+            <li><span>Volunteer, Apna Foundation</span><i>Taught digital literacy</i></li>
+          </ul>
+        </div>
+
+        <div class="beyond__col beyond__col--quote reveal" data-reveal>
+          <blockquote>
+            "If a task is repetitive, I'd rather teach a machine to do it — then go build
+            the next interesting thing."
+          </blockquote>
+          <span class="beyond__sign">— Aryan</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="contact section" id="contact">
+      <div class="contact__inner">
+        <span class="contact__eyebrow reveal" data-reveal>Let's build something</span>
+        <h2 class="contact__title reveal" data-reveal>
+          Have an idea worth <span class="grad">automating?</span>
+        </h2>
+        <p class="contact__lead reveal" data-reveal>
+          Whether it's taming the edge, shipping a product, or wiring up an AI agent —
+          I'd love to hear about it. My inbox is always open.
+        </p>
+
+        <div class="contact__actions reveal" data-reveal>
+          <a href="mailto:aryanbhutda13@gmail.com" class="btn btn--primary magnetic" data-cursor="hover">
+            <span>Say hello</span><i class="arrow">→</i>
+          </a>
+          <button class="btn btn--ghost magnetic" id="copyEmail" data-cursor="hover">
+            <span id="copyEmailText">aryanbhutda13@gmail.com</span>
+          </button>
+        </div>
+
+        <div class="contact__links reveal" data-reveal>
+          <a href="https://www.linkedin.com/in/aryan-bhutada-5a1866205/" target="_blank" rel="noopener" data-cursor="hover">LinkedIn ↗</a>
+          <a href="https://github.com/AryanBhutda" target="_blank" rel="noopener" data-cursor="hover">GitHub ↗</a>
+          <a href="tel:+919370330696" data-cursor="hover">+91 93703 30696</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="footer__logo">Aryan Bhutada</span>
+      <span class="footer__meta">Cloud · Automation · AI — crafted with care, Nagpur</span>
+      <button class="footer__top" id="toTop" data-cursor="hover">Back to top ↑</button>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
